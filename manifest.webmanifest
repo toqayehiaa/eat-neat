@@ -1,0 +1,16 @@
+{
+  "name": "Eat Neat",
+  "short_name": "Eat Neat",
+  "description": "Weekly meals, groceries and calories on a budget, made for Egypt.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7ecda",
+  "theme_color": "#b4502a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
